@@ -1,0 +1,56 @@
+# Dependencies, package manager caches and generated output
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.vite/
+dist/
+build/
+coverage/
+.cache/
+*.tsbuildinfo
+vite.config.*.timestamp-*.mjs
+
+# Local configuration and credentials. Keep the public template.
+.env
+.env.*
+!.env.example
+*.env
+.npmrc
+.netrc
+.aws/
+.ssh/
+secrets/
+.secrets/
+credentials*.json
+service-account*.json
+serviceAccount*.json
+*firebase-adminsdk*.json
+api-keys.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Logs, database exports and temporary files
+logs/
+*.log
+*.log.*
+*.pid
+*.pid.lock
+dump/
+*.bson
+*.bak
+*.tmp
+*.swp
+
+# Editor and OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
